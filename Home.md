@@ -21,7 +21,10 @@ Make your popout extensible, and it can have some tab, table complexe, diagram a
 
 <img src="https://raw.githubusercontent.com/JGrndn/cwPopout/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
 
+##
 
+If you are in version 4.0 or 4.1 or if you use the tablecomplexEnhanced, delete the file 
+C:\Casewise\Evolve\Site\bin\webDesigner\custom\Marketplace\libs\cwPopout\src\cwKendoGrid.js
 
 
 

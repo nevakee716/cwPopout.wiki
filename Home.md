@@ -27,7 +27,7 @@ Diagram can now be display event if they aren't on the top level
 
 ## Screen Shot
 
-<img src="https://raw.githubusercontent.com/JGrndn/cwPopout/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
+<img src="https://raw.githubusercontent.com/nevakee716/cwPopout/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 
